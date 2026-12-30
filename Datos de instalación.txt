@@ -1,0 +1,103 @@
+============================================================
+PAQUETES DE VOZ - XIAOMI MI ROBOT VACUUM GEN1 / ROBOROCK V1
+VALetudo
+============================================================
+
+Este documento contiene los datos necesarios para reinstalar
+las dos voces colombianas desde la interfaz de Valetudo.
+
+------------------------------------------------------------
+1. VOZ FEMENINA - COLOMBIANA
+------------------------------------------------------------
+
+Nombre de la voz:
+Microsoft Edge TTS - es-CO-SalomeNeural
+
+Archivo:
+voz_colombia_v4.pkg
+
+URL RAW:
+https://raw.githubusercontent.com/andresflower/roborock-voz-colombia/refs/heads/main/voz_colombia_v4.pkg
+
+LANGUAGE CODE:
+es
+
+MD5:
+6b06675908929028b0a651e582f37877
+
+Configuración de audio:
+- Compresión: threshold -20 dB
+- Ratio: 4:1
+- Attack: 5 ms
+- Release: 100 ms
+- Normalización: -9 LUFS
+- Pico máximo: -1 dBTP
+- Formato: PCM 16 bits
+- Frecuencia: 16000 Hz
+- Canales: Mono
+
+
+------------------------------------------------------------
+2. VOZ MASCULINA - COLOMBIANA
+------------------------------------------------------------
+
+Nombre de la voz:
+Microsoft Edge TTS - es-CO-GonzaloNeural
+
+Archivo:
+voz_colombia_hombre_v1.pkg
+
+URL RAW:
+https://raw.githubusercontent.com/andresflower/roborock-voz-colombia/refs/heads/main/voz_colombia_hombre_v1.pkg
+
+LANGUAGE CODE:
+es
+
+MD5:
+fb95c89eafd50e0f10dfe71ddd81186a
+
+Configuración de audio:
+- Compresión: threshold -20 dB
+- Ratio: 4:1
+- Attack: 5 ms
+- Release: 100 ms
+- Normalización: -9 LUFS
+- Pico máximo: -1 dBTP
+- Formato: PCM 16 bits
+- Frecuencia: 16000 Hz
+- Canales: Mono
+
+
+------------------------------------------------------------
+3. INSTRUCCIONES PARA INSTALAR
+------------------------------------------------------------
+
+1. Entrar a la interfaz web de Valetudo.
+2. Ir a la sección de administración de paquetes de voz.
+3. Introducir la URL RAW del paquete deseado.
+4. Introducir el Language Code: es
+5. Introducir el MD5 correspondiente.
+6. Iniciar la instalación.
+7. Esperar a que termine el proceso.
+8. Ejecutar Test Sound Volume para comprobar el audio.
+
+IMPORTANTE:
+- Cada paquete tiene su propio MD5.
+- No intercambiar los MD5 entre las dos voces.
+- Para cambiar de voz, instalar el paquete correspondiente.
+- Conservar los archivos .pkg como copias de seguridad.
+- La voz femenina versión 4 es la versión elegida.
+- La voz masculina versión 1 utiliza el mismo procesamiento
+  de audio que la femenina versión 4.
+
+
+------------------------------------------------------------
+4. REPOSITORIO DE GITHUB
+------------------------------------------------------------
+
+https://github.com/andresflower/roborock-voz-colombia
+
+
+------------------------------------------------------------
+FIN DEL DOCUMENTO
+------------------------------------------------------------
